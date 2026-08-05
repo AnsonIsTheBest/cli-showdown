@@ -1,7 +1,16 @@
 # ps-chat-cli
 
+mvp 100% by claude because im lazi
+
+todo(that will prob never be done by myself so more like wishlist):
+battling support
+better formating
+styles switching(like ones that pretend you are actually working or installing sth, with some button that changes to the installing mode where it flushes some install logs to switch out the original mode, kind of like boss key)
+
+everything below done by claude
+
 A dev-console-styled CLI client for Pokemon Showdown — **chat, rooms, and
-login only**. No battling, no team builder, on purpose.
+login only**. No battling and team builder YET
 
 Connects directly to the official server (`wss://sim3.psim.us/showdown/websocket`)
 over WebSocket, using the same login handshake as the real client
@@ -70,14 +79,3 @@ via `/raw`, e.g. `/raw /me waves` sends the real PS `/me` command.
   hidden behind a flag. Extending this to battles would need a fair
   amount of new protocol handling (`|request|` JSON, choice validation,
   etc.) that's deliberately out of scope here.
-
-## A note on testing
-
-I couldn't verify live connectivity from the sandbox this was built in —
-its network egress allowlist doesn't include `psim.us` / `pokemonshowdown.com`.
-The protocol parser is unit-tested against real sample frames (including a
-guard test that battle frames produce zero events), but you'll want to run
-`node bin/ps-chat.js` yourself the first time to confirm the live login/join/chat
-flow end-to-end. If something in the login handshake breaks against the real
-server, the most likely culprit is the login response shape — ping me with
-the raw error and I can adjust `connection.js`'s `login()` method.
