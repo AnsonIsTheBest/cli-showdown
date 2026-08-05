@@ -3,11 +3,18 @@
 mvp 100% by claude because im lazi
 
 todo(that will prob never be done by myself so more like wishlist):
+
 battling support
+
 better formating
+
 styles switching(like ones that pretend you are actually working or installing sth, with some button that changes to the installing mode where it flushes some install logs to switch out the original mode, kind of like boss key)
 
+
+
 everything below done by claude
+
+
 
 A dev-console-styled CLI client for Pokemon Showdown — **chat, rooms, and
 login only**. No battling and team builder YET
